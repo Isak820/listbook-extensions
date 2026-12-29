@@ -1,0 +1,16 @@
+﻿name: Publish index
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate index.json
+        run: python -m json.tool index.json > /dev/null
+      - name: Done
+        run: echo "index.json publicado. La app lo lee desde raw.githubusercontent.com."
