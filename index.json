@@ -9,7 +9,7 @@
       "versionCode": 1,
       "lang": "es",
       "description": "Fuente WeLib (la.welib.org). Actualizable sin actualizar la app.",
-      "pkg": "https://raw.githubusercontent.com/Isak820/listbook-extensions/main/welib.jar",
+      "pkg": "https://raw.githubusercontent.com/Isak820/listbook-extensions/builds/welib.jar",
       "sourceClass": "com.app.listbook.extension.remote.WelibSource"
     }
   ]
