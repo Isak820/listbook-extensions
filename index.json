@@ -1,0 +1,16 @@
+﻿{
+  "name": "Listbook extensions",
+  "description": "Extensiones para Listbook (WeLib)",
+  "extensions": [
+    {
+      "id": "welib",
+      "name": "WeLib",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "lang": "es",
+      "description": "Fuente WeLib (la.welib.org). Actualizable sin actualizar la app.",
+      "pkg": "https://raw.githubusercontent.com/Isak820/listbook-extensions/main/welib.jar",
+      "sourceClass": "com.app.listbook.extension.remote.WelibSource"
+    }
+  ]
+}
