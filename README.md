@@ -1,6 +1,6 @@
 ﻿# listbook-extensions
 
-Repositorio de extensiones para **Listbook** (WeLib).
+Repositorio de extensiones para **Listbook**.
 
 ## Cómo lo usa la app
 En la app: **Extensiones → Repositorio de extensiones** pega la URL del `index.json` (raw) y pulsa **Buscar actualizaciones** / **Instalar**.
